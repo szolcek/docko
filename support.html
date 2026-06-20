@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docko — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #111; } a { color: #4ea1ff; } }
+  h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  .meta { color: #888; font-size: .9rem; margin-bottom: 2rem; }
+  a { color: #0066cc; }
+  .q { font-weight: 600; margin-top: 1.25rem; }
+  ul { padding-left: 1.25rem; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #888; }
+</style>
+</head>
+<body>
+<h1>Docko Support</h1>
+<p class="meta">Help &amp; frequently asked questions</p>
+
+<p>Docko turns a USB-C iPad into a low-latency HDMI monitor and recorder using a generic USB-C UVC capture card.
+If something isn't working, the answers below cover the most common cases. For anything else, email us — we read
+every message.</p>
+
+<h2>Requirements</h2>
+<ul>
+  <li>A <strong>USB-C iPad</strong> running <strong>iPadOS 18 or later</strong>.</li>
+  <li>A <strong>generic USB-C UVC HDMI capture card</strong> (the kind that shows up as a standard webcam).</li>
+  <li>An HDMI cable from the source device (console, camera, PC, etc.) into the capture card.</li>
+</ul>
+<p>UVC capture is only possible on a USB-C iPad. iPhones and Lightning iPads cannot ingest a capture card, so
+Docko is an iPad-only app.</p>
+
+<h2>Troubleshooting</h2>
+
+<p class="q">"No capture device found"</p>
+<ul>
+  <li>Make sure the capture card is plugged directly into the iPad's USB-C port and the HDMI source is on.</li>
+  <li>Try a different USB-C cable — some charge-only cables don't carry data.</li>
+  <li>Confirm the capture card is a UVC ("plug-and-play / no driver needed") model.</li>
+  <li>Unplug and replug the card; Docko detects hot-plugging automatically.</li>
+</ul>
+
+<p class="q">I see video but no sound</p>
+<ul>
+  <li>Some capture cards have no audio function — Docko will show "No audio" in that case.</li>
+  <li>Check that the source's HDMI audio output is enabled and the in-app volume is not muted.</li>
+</ul>
+
+<p class="q">The picture looks delayed</p>
+<ul>
+  <li>Use the lowest-latency path: turn off filters and picture adjustments when you don't need them.</li>
+  <li>Latency also depends on your capture card and the source device's own output lag.</li>
+</ul>
+
+<p class="q">My screenshots or recordings aren't saving</p>
+<ul>
+  <li>Docko needs add-only Photos permission. If you declined it, enable it in
+      <strong>Settings &rsaquo; Docko &rsaquo; Photos</strong>.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Still stuck, or have a feature request? Email
+<a href="mailto:maxszolcek@gmail.com">maxszolcek@gmail.com</a> and include your iPad model, iPadOS version,
+and capture card if relevant.</p>
+
+<footer>
+<p>&copy; 2026 Max Szolcek &middot; <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+</body>
+</html>
